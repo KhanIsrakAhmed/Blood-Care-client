@@ -4,8 +4,6 @@
 
 ## 🔗 Live Site
 
-**Live Link:** [https://bloodcare-11.netlify.app/](https://bloodcare-11.netlify.app/)
-
 ## 📁 Repositories
 
 | Side | Repository |
